@@ -132,7 +132,7 @@ export default function ExpenseBook() {
         <header className="mb-12 sm:mb-16">
           <p className="text-sm tracking-[0.18em] text-neutral-400 sm:text-xs">ACCOUNT BOOK</p>
           <h1 className="mt-3 text-[2rem] font-semibold leading-tight tracking-tight text-neutral-900 sm:text-4xl">
-            나의 AI 가계부
+            나의 Smart 가계부
           </h1>
           <p className="mt-3 max-w-sm text-base leading-relaxed text-neutral-500 sm:text-[15px]">
             날짜, 금액, 내용을 기록하세요.

@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "나의 AI 가계부",
+  title: "나의 Smart 가계부",
   description: "간단한 지출 내역을 기록하는 가계부",
 };
 
